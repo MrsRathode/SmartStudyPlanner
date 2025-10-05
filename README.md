@@ -17,7 +17,9 @@ This project uses _file handling_ to store data persistently and _object-oriente
 
 ## 🧩 Project Structure
 
+```bash
 SmartStudyPlanner/ │── main.cpp # Main program source code │── study_data.txt # Data storage (auto-created) │── README.md # Project documentation │── LICENSE (optional) # Open-source license
+```
 
 ---
 
