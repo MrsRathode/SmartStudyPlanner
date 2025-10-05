@@ -1,0 +1,6 @@
+maths
+2
+,620256900
+c++,20
+maths,50
+chemistry,80
